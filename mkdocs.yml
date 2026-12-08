@@ -1,0 +1,6 @@
+site_name: دليل الشماغ
+site_description: دليل عملي لاختيار الشماغ المناسب
+theme:
+  name: mkdocs
+nav:
+  - الرئيسية: index.md
